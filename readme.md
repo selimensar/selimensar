@@ -16,8 +16,8 @@ Full stack web developer in Langley, BC (Vancouver area). I build websites and w
 
 Most client code is private. The live sites, with screenshots, are on my portfolio.
 
-**Portfolio:** [selim-ensar-koksal.vercel.app](https://selim-ensar-koksal.vercel.app/)
-**LinkedIn:** [selim-ensar-koksal](https://www.linkedin.com/in/selim-ensar-koksal/)
-**Email:** selimensarkoksal@gmail.com
+- **Portfolio:** [selim-ensar-koksal.vercel.app](https://selim-ensar-koksal.vercel.app/)
+- **LinkedIn:** [selim-ensar-koksal](https://www.linkedin.com/in/selim-ensar-koksal/)
+- **Email:** selimensarkoksal@gmail.com
 
 Open to full-time roles in web development, technical SEO and web operations.
